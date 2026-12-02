@@ -1,3 +1,4 @@
+PATH = './inputs/01.txt'
 
 def read_counts(path):
     counts = {}
@@ -31,13 +32,13 @@ def get_product(nums):
         product *= n
     return product 
 
+if __name__ == '__main__':
+    counts = read_counts(PATH)
+    buckets = get_buckets(counts)
 
-counts = read_counts('./inputs/01.txt')
-buckets = get_buckets(counts)
+    top = get_k(buckets[::-1], 3)
+    bottom = get_k(buckets, 3)
 
-top = get_k(buckets[::-1], 3)
-bottom = get_k(buckets, 3)
-
-print("part 1:", top, "product =", get_product(top))
-print("part 2:", bottom, "product =", get_product(bottom))
+    print('part 1:', top, 'product =', get_product(top))
+    print('part 2:', bottom, 'product =', get_product(bottom))
 
