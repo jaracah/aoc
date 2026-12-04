@@ -23,6 +23,7 @@ def rearrange_for_max_dist(line):
     new_order = 'r' + COLORS[:0:-1]
     return ''.join(c * counts.get(c, 0) for c in new_order)
 
+
 if __name__ == '__main__':
     with open(PATH) as file:
         line = file.read().strip()

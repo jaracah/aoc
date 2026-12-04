@@ -32,6 +32,7 @@ def get_product(nums):
         product *= n
     return product 
 
+
 if __name__ == '__main__':
     counts = read_counts(PATH)
     buckets = get_buckets(counts)
