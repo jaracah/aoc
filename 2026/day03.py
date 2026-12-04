@@ -1,13 +1,4 @@
 
-'''
-to be a square: 
-    tl bl y val is same and
-    tr br y val is same and
-    tl tr x val is same and
-    bl br x val is same
-'''
-
-
 PATH = './inputs/03.txt'
 
 
@@ -27,6 +18,7 @@ def count_squares(grid):
         for y, c in enumerate(row)
         if c == '#'
     )
+
 
 if __name__ == '__main__':
     with open(PATH) as f:
