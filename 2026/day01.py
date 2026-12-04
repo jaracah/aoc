@@ -1,4 +1,6 @@
+
 PATH = './inputs/01.txt'
+
 
 def read_counts(path):
     counts = {}

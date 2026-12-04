@@ -25,3 +25,4 @@ if __name__ == '__main__':
         grid = f.read().split()
 
     print('part 1:', count_squares(grid))
+

@@ -2,6 +2,7 @@
 PATH = './inputs/02.txt'
 COLORS = 'roygbv'
 
+
 def dist(x, y):
     return (COLORS.index(y) - COLORS.index(x) - 1) % len(COLORS) + 1
 
