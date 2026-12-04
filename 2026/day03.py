@@ -39,6 +39,7 @@ def count_all_squares(grid):
                 count += 1
     return count
 
+
 if __name__ == '__main__':
     with open(PATH) as f:
         grid = f.read().split()
